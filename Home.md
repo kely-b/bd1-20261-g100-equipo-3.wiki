@@ -8,3 +8,9 @@ Más que una red social, ByteCampus es el ecosistema digital definitivo para la 
 
 Caso de Estudio: Sistema de Gestión ByteCampus
 
+Integrantes
+
+Kely Andrea Barrientos Pino
+Tomas Henao Cardona
+Brayan Zabdiel Leon Mendoza
+Lesly Tatiana Tabares Muñoz
