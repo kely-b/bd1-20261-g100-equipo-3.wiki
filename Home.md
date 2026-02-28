@@ -14,3 +14,5 @@ Kely Andrea Barrientos Pino
 Tomas Henao Cardona
 Brayan Zabdiel Leon Mendoza
 Lesly Tatiana Tabares Muñoz
+
+<img width="1709" height="805" alt="Evidencia Fotografica" src="https://github.com/user-attachments/assets/0fa21838-6e7b-4bec-b4e0-e31cc9e87359" />
